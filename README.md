@@ -1,14 +1,69 @@
 <div align="center">
   <img src="assets/icon.svg" alt="TabKeep Icon" width="84" height="84" />
   <h1>TabKeep</h1>
-  <p>
-    <strong>Lightweight, privacy-first browser extension to save, auto-recover, organize, and restore tab groups in one click.</strong>
-  </p>
   <p dir="rtl">
     <strong>إضافة متصفح خفيفة وبسيطة لحفظ التبويبات وتنظيمها في مجموعات، مع الحفظ التلقائي واستعادتها بنقرة واحدة.</strong>
   </p>
+  <p>
+    <strong>Lightweight, privacy-first browser extension to save, auto-recover, organize, and restore tab groups in one click.</strong>
+  </p>
   <br />
   <img src="https://raw.githubusercontent.com/Hossam-Majrashi/TabKeep/main/assets/Screenshot.png?v=2" alt="TabKeep Screenshot" width="360" />
+</div>
+
+---
+
+<div dir="rtl">
+
+## العربية
+
+### نبذة عن المشروع
+
+**TabKeep** إضافة متصفح بسيطة وسريعة مبنية بتقنيات **WXT** و **React** و **TypeScript** و **Tailwind CSS**، لحفظ التبويبات المفتوحة في مجموعات وتنظيمها وإعادة فتحها بنقرة واحدة، مع حفظ محلي دائم دون الحاجة لحساب أو استهلاك لموارد المتصفح.
+
+### الوظائف الأساسية
+
+- **حفظ التبويبات (Save Tabs):** حفظ جميع التبويبات المفتوحة في النافذة الحالية داخل مجموعة.
+- **إنشاء المجموعات (Create Groups):** إنشاء مجموعات بأسماء مخصصة وإضافة الروابط إليها.
+- **الاستعادة بنقرة واحدة (Restore Tabs):** إعادة فتح جميع تبويبات المجموعة دفعة واحدة، أو فتح أي رابط منفرداً.
+- **الحفظ التلقائي والاسترداد عند الإغلاق المفاجئ (Auto Save):** متابعة الجلسة المفتوحة وحفظها محلياً باستمرار بحيث تُحفظ التبويبات تلقائياً مع تاريخها ووقتها عند إغلاق المتصفح فجأة أو إغلاقه عدة مرات وتظهر تحت بعضها بدون حد.
+- **تعديل وحذف المجموعات (Edit & Delete Groups):** تعديل أسماء المجموعات وعناوين الروابط وروابطها، أو حذفها بتأكيد سريع.
+- **البحث الفوري (Search):** البحث عن المجموعات المحفوظة عبر اسم المجموعة أو عنوان التبويب أو الرابط.
+- **الوضع الداكن والفاتح:** دعم الوضع التلقائي للنظام، والوضع الفاتح، والوضع الداكن.
+- **واجهة ثنائية اللغة (عربي / إنجليزي):** زر تبديل مباشر بين العربية (`RTL`) والإنجليزية (`LTR`).
+- **تخزين محلي 100%:** جميع البيانات تُخزَّن محلياً عبر `Browser Storage API` دون أي حسابات أو إرسال بيانات خارج الجهاز.
+
+### المتصفحات المدعومة
+
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+- Brave
+- Opera
+
+### التطوير والبناء
+
+```bash
+# تثبيت الحزم
+pnpm install
+
+# التشغيل في وضع التطوير (Chromium / Firefox)
+pnpm dev
+pnpm dev:firefox
+
+# فحص الأنواع وتشغيل الاختبارات
+pnpm compile
+pnpm test
+
+# بناء نسخ الإنتاج
+pnpm build
+pnpm build:firefox
+
+# توليد حزم التوزيع (.zip)
+pnpm zip
+pnpm zip:firefox
+```
+
 </div>
 
 ---
@@ -64,43 +119,11 @@ pnpm zip:firefox
 
 ---
 
-<div dir="rtl">
+## المطور / Developer
 
-## العربية
-
-### نبذة عن المشروع
-
-**TabKeep** إضافة متصفح بسيطة وسريعة مبنية بتقنيات **WXT** و **React** و **TypeScript** و **Tailwind CSS**، لحفظ التبويبات المفتوحة في مجموعات وتنظيمها وإعادة فتحها بنقرة واحدة، مع حفظ محلي دائم دون الحاجة لحساب أو استهلاك لموارد المتصفح.
-
-### الوظائف الأساسية
-
-- **حفظ التبويبات (Save Tabs):** حفظ جميع التبويبات المفتوحة في النافذة الحالية داخل مجموعة.
-- **إنشاء المجموعات (Create Groups):** إنشاء مجموعات بأسماء مخصصة وإضافة الروابط إليها.
-- **الاستعادة بنقرة واحدة (Restore Tabs):** إعادة فتح جميع تبويبات المجموعة دفعة واحدة، أو فتح أي رابط منفرداً.
-- **الحفظ التلقائي والاسترداد عند الإغلاق المفاجئ (Auto Save):** متابعة الجلسة المفتوحة وحفظها محلياً باستمرار بحيث تُحفظ التبويبات تلقائياً مع تاريخها ووقتها عند إغلاق المتصفح فجأة أو إغلاقه عدة مرات وتظهر تحت بعضها بدون حد.
-- **تعديل وحذف المجموعات (Edit & Delete Groups):** تعديل أسماء المجموعات وعناوين الروابط وروابطها، أو حذفها بتأكيد سريع.
-- **البحث الفوري (Search):** البحث عن المجموعات المحفوظة عبر اسم المجموعة أو عنوان التبويب أو الرابط.
-- **الوضع الداكن والفاتح:** دعم الوضع التلقائي للنظام، والوضع الفاتح، والوضع الداكن.
-- **واجهة ثنائية اللغة (عربي / إنجليزي):** زر تبديل مباشر بين العربية (`RTL`) والإنجليزية (`LTR`).
-- **تخزين محلي 100%:** جميع البيانات تُخزَّن محلياً عبر `Browser Storage API` دون أي حسابات أو إرسال بيانات خارج الجهاز.
-
-### المتصفحات المدعومة
-
-- Google Chrome
-- Mozilla Firefox
-- Microsoft Edge
-- Brave
-- Opera
-
-</div>
-
----
-
-## Developer / المطور
-
-- **Name / الاسم:** Hossam Hassan Majrashi — حسام حسن مجرشي
-- **Email / البريد:** [Hossam.Majrashi@gmail.com](mailto:Hossam.Majrashi@gmail.com)
-- **Website / الموقع:** [https://hossam-majrashi.github.io/Works/](https://hossam-majrashi.github.io/Works/)
+- **الاسم / Name:** حسام حسن مجرشي — Hossam Hassan Majrashi
+- **البريد / Email:** [Hossam.Majrashi@gmail.com](mailto:Hossam.Majrashi@gmail.com)
+- **الموقع / Website:** [https://hossam-majrashi.github.io/Works/](https://hossam-majrashi.github.io/Works/)
 
 ## License
 
