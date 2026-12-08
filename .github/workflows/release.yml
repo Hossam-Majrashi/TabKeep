@@ -1,0 +1,61 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm compile
+
+      - name: Run unit tests
+        run: pnpm test
+
+      - name: Build Chrome and Firefox release packages
+        run: |
+          pnpm zip
+          pnpm zip:firefox
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: TabKeep ${{ github.ref_name }}
+          generate_release_notes: false
+          body: |
+            ## TabKeep ${{ github.ref_name }}
+
+            ### Downloads / التحميلات
+            - **Chrome / Edge / Brave / Opera (MV3):** `tabkeep-*-chrome.zip`
+            - **Firefox (MV2):** `tabkeep-*-firefox.zip`
+            - **Source Archive:** `tabkeep-*-sources.zip`
+
+            ### Quick Install / التثبيت السريع
+            - **Chrome / Edge / Brave / Opera:** Download the `*-chrome.zip` file, extract it, open `chrome://extensions` (or `edge://extensions`), enable **Developer mode**, and click **Load unpacked**.
+            - **Firefox:** Download the `*-firefox.zip` file and load `manifest.json` via `about:debugging#/runtime/this-firefox` (or install from Firefox Add-ons once signed/listed).
+          files: |
+            .output/*-chrome.zip
+            .output/*-firefox.zip
+            .output/*-sources.zip
