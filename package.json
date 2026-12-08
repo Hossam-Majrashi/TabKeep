@@ -9,6 +9,7 @@
     "url": "https://hossam-majrashi.github.io/Works/"
   },
   "type": "module",
+  "packageManager": "pnpm@12.28.0",
   "scripts": {
     "dev": "wxt",
     "dev:firefox": "wxt -b firefox",
