@@ -8,7 +8,7 @@
     <strong>إضافة متصفح خفيفة وبسيطة لحفظ التبويبات وتنظيمها في مجموعات، مع الحفظ التلقائي واستعادتها بنقرة واحدة.</strong>
   </p>
   <br />
-  <img src="assets/Screenshot.png" alt="TabKeep Screenshot" width="360" />
+  <img src="https://raw.githubusercontent.com/Hossam-Majrashi/TabKeep/main/assets/Screenshot.png?v=2" alt="TabKeep Screenshot" width="360" />
 </div>
 
 ---
