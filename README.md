@@ -7,6 +7,8 @@
   <p dir="rtl">
     <strong>إضافة متصفح خفيفة وبسيطة لحفظ التبويبات وتنظيمها في مجموعات، مع الحفظ التلقائي واستعادتها بنقرة واحدة.</strong>
   </p>
+  <br />
+  <img src="assets/Screenshot.png" alt="TabKeep Screenshot" width="360" />
 </div>
 
 ---
