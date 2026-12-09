@@ -1,6 +1,6 @@
 {
   "name": "tabkeep",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Save open tabs into organized groups and restore them with one click.",
   "author": {
